@@ -90,15 +90,12 @@
   }
   .hero-mesh{
     position:absolute; inset:0; z-index:0; pointer-events:none;
-    background:
-      radial-gradient(ellipse 60% 50% at 80% 10%, rgba(110,91,255,0.22), transparent 60%),
-      radial-gradient(ellipse 50% 40% at 10% 30%, rgba(63,200,232,0.14), transparent 60%),
-      radial-gradient(ellipse 70% 60% at 50% 100%, rgba(201,162,74,0.10), transparent 60%);
+    background: url("assets/hero-bg.jpg") no-repeat center center / cover;
   }
   .hero-lines{
     position:absolute; inset:0; z-index:0; opacity:0.5;
-    background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size:80px 80px;
+    background-image:linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px), url("assets/abstract-tech.jpg");
+    background-size: 80px 80px, 80px 80px, cover;
     mask-image:radial-gradient(ellipse 70% 60% at 50% 30%, black 10%, transparent 70%);
   }
   .eyebrow-row{position:relative; z-index:2; display:flex; align-items:center; gap:14px; margin-bottom:42px;}
@@ -205,7 +202,7 @@
   /* ---------- process dark band w/ image-style visual ---------- */
   .process-wrap{display:grid; grid-template-columns:0.85fr 1.15fr; gap:80px;}
   .process-visual{position:relative; border-radius:2px; overflow:hidden; min-height:560px;
-    background:linear-gradient(155deg, #15152A 0%, #0B0B12 60%);
+    background: url("assets/office-premium.jpg") no-repeat center center / cover;
     border:1px solid var(--line);
   }
   .process-visual .glass-card{
@@ -241,10 +238,10 @@
   .phone-stage{position:relative; display:flex; justify-content:center;}
   .phone-glow{position:absolute; width:340px; height:340px; border-radius:50%; background:radial-gradient(circle, rgba(110,91,255,0.35), transparent 70%); filter:blur(50px); top:40px;}
   .phone{
-    position:relative; width:290px; border-radius:36px; background:linear-gradient(160deg,#1B1B2E,#0B0B12);
+    position:relative; width:290px; border-radius:36px;     background: url("assets/software-dev.jpg") no-repeat center center / cover;
     padding:14px; box-shadow:0 60px 120px -50px rgba(0,0,0,0.7); border:1px solid var(--line);
   }
-  .phone-screen{background:#0B0B12; border-radius:26px; padding:30px 22px; min-height:540px;}
+  .phone-screen{    background: url("assets/software-dev.jpg") no-repeat center center / cover; border-radius:26px; padding:30px 22px; min-height:540px;}
   .phone-screen .ptag{font-family:'JetBrains Mono'; font-size:0.62rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:22px;}
   .phone-card{border-radius:2px; padding:20px; margin-bottom:14px; border:1px solid var(--line);}
   .phone-card.hi{background:linear-gradient(135deg, rgba(110,91,255,0.25), rgba(63,200,232,0.12));}
